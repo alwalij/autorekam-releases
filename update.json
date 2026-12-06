@@ -3,8 +3,8 @@
     "versionName":  "0.3.13",
     "androidUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.3.13/AutoRekam-0.3.13-debug.apk",
     "sha256":  "17da4d59f58205c6010101ca5c22d606a3f04bc4376049ad0fd4493827d12096",
-    "iosVersion":  "0.3.14",
-    "iosBuild":  21,
-    "iosUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.3.14/AutoRekam-ios-0.3.14.ipa",
-    "notes":  "Android: update foreground + notifikasi Install + SHA-256. iOS 0.3.14: live beauty face-only, kecerahan wajah, orientasi portrait fix."
+    "iosVersion":  "0.3.15",
+    "iosBuild":  22,
+    "iosUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.3.15/AutoRekam-ios-0.3.15.ipa",
+    "notes":  "Android: update foreground + notifikasi Install + SHA-256. iOS 0.3.15: live beauty face-only, kecerahan wajah, orientasi portrait fix."
 }
