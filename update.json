@@ -1,0 +1,9 @@
+{
+    "versionCode":  19,
+    "versionName":  "0.3.12",
+    "androidUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.3.12/AutoRekam-0.3.12-debug.apk",
+    "iosVersion":  "0.3.9",
+    "iosBuild":  16,
+    "iosUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.3.12/AutoRekam-ios-0.3.9.ipa",
+    "notes":  "Progress ekspor, scene Pendek/Panjang, DeepSeek opsional, auto-update Android."
+}
