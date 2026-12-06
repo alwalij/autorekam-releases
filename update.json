@@ -1,10 +1,10 @@
 {
-    "versionCode":  20,
-    "versionName":  "0.3.13-sha-test",
+    "versionCode":  19,
+    "versionName":  "0.3.12",
     "androidUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.3.12/AutoRekam-0.3.12-debug.apk",
-    "sha256":  "0000000000000000000000000000000000000000000000000000000000000000",
-    "iosVersion":  "0.3.10-test",
-    "iosBuild":  17,
+    "sha256":  "0ab18bcff09b8e3e42265f9dc3a70638faaa8ca23adaa22105e7af9ca7d18446",
+    "iosVersion":  "0.3.9",
+    "iosBuild":  16,
     "iosUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.3.12/AutoRekam-ios-0.3.9.ipa",
-    "notes":  "Tes verifikasi SHA-256."
+    "notes":  "Progress ekspor, scene Pendek/Panjang, DeepSeek opsional, auto-update Android."
 }
