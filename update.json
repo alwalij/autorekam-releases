@@ -1,10 +1,10 @@
 {
-    "versionCode":  21,
-    "versionName":  "0.3.14-test",
+    "versionCode":  20,
+    "versionName":  "0.3.13",
     "androidUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.3.13/AutoRekam-0.3.13-debug.apk",
-    "sha256":  "7af4dccb59845a0678687fe91b9f8930ae194aa5458df45af9929f4b7d9d7baf",
-    "iosVersion":  "0.3.12-test",
-    "iosBuild":  19,
+    "sha256":  "17da4d59f58205c6010101ca5c22d606a3f04bc4376049ad0fd4493827d12096",
+    "iosVersion":  "0.3.11",
+    "iosBuild":  18,
     "iosUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.3.13/AutoRekam-ios-0.3.11.ipa",
-    "notes":  "Tes update service foreground."
+    "notes":  "Android: update foreground + notifikasi Install + SHA-256. iOS: beauty sedang, kecerahan seluruh frame, blur terpisah."
 }
