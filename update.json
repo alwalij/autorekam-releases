@@ -3,8 +3,8 @@
     "versionName":  "0.3.12",
     "androidUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.3.12/AutoRekam-0.3.12-debug.apk",
     "sha256":  "0ab18bcff09b8e3e42265f9dc3a70638faaa8ca23adaa22105e7af9ca7d18446",
-    "iosVersion":  "0.3.10",
-    "iosBuild":  17,
-    "iosUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.3.12/AutoRekam-ios-0.3.10.ipa",
-    "notes":  "Android: progress ekspor, scene Pendek/Panjang, auto-update. iOS: Beauty dan blur terpisah, progress ekspor."
+    "iosVersion":  "0.3.11",
+    "iosBuild":  18,
+    "iosUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.3.12/AutoRekam-ios-0.3.11.ipa",
+    "notes":  "Android: progress ekspor, scene Pendek/Panjang, auto-update. iOS: beauty sedang dengan kecerahan seluruh frame, blur terpisah."
 }
