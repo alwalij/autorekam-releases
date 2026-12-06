@@ -3,8 +3,8 @@
     "versionName":  "0.4.0",
     "androidUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.4.0/AutoRekam-0.4.0-debug.apk",
     "sha256":  "5a522c092ab71daad1f241a5ff9ed6b391e2201ea892971b9bbddea0a8c83d76",
-    "iosVersion":  "0.4.0",
-    "iosBuild":  23,
-    "iosUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.4.0/AutoRekam-ios-0.4.0.ipa",
-    "notes":  "Remote Monitor WebRTC (iPhone/Android sebagai kamera, Android sebagai monitor), beauty face-only, orientasi portrait fix."
+    "iosVersion":  "0.4.1",
+    "iosBuild":  24,
+    "iosUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.4.1/AutoRekam-ios-0.4.1.ipa",
+    "notes":  "iOS 0.4.1: info sisa masa sideload di Pengaturan + Remote Monitor WebRTC. Android 0.4.0: Remote Monitor."
 }
