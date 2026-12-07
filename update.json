@@ -1,10 +1,10 @@
 {
-    "versionCode":  22,
-    "versionName":  "0.4.2",
-    "androidUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.4.2/AutoRekam-0.4.2-debug.apk",
-    "sha256":  "7eaebc2580ce273eade1d460b9a9da7cb2106a46cbad465ffbcb0f919c182304",
-    "iosVersion":  "0.4.2",
-    "iosBuild":  25,
-    "iosUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.4.2/AutoRekam-ios-0.4.2.ipa",
-    "notes":  "Remote Monitor pairing via QR, WebRTC low latency. iOS: sideload expiry info. Android + iOS 0.4.2."
+    "versionCode":  23,
+    "versionName":  "0.4.3",
+    "androidUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.4.3/AutoRekam-0.4.3-debug.apk",
+    "sha256":  "c27ca94790757e415d0bc494a773b8352d3b026e502dbad12afabc5ceb8d63d8",
+    "iosVersion":  "0.4.3",
+    "iosBuild":  26,
+    "iosUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.4.3/AutoRekam-ios-0.4.3.ipa",
+    "notes":  "Remote Monitor tetap terhubung saat pindah scene sampai Putuskan. QR pairing. iOS: sideload expiry info."
 }
