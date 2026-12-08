@@ -1,10 +1,10 @@
 {
-    "versionCode":  23,
-    "versionName":  "0.4.3",
-    "androidUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.4.3/AutoRekam-0.4.3-debug.apk",
-    "sha256":  "c27ca94790757e415d0bc494a773b8352d3b026e502dbad12afabc5ceb8d63d8",
-    "iosVersion":  "0.4.3",
-    "iosBuild":  26,
-    "iosUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.4.3/AutoRekam-ios-0.4.3.ipa",
-    "notes":  "Remote Monitor tetap terhubung saat pindah scene sampai Putuskan. QR pairing. iOS: sideload expiry info."
+    "versionCode":  24,
+    "versionName":  "0.4.4",
+    "androidUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.4.4/AutoRekam-0.4.4-debug.apk",
+    "sha256":  "2141e2ece4468ea171a19fc444a90c6c477ffd78687b1c6e09c67e703899f864",
+    "iosVersion":  "0.4.4",
+    "iosBuild":  27,
+    "iosUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.4.4/AutoRekam-ios-0.4.4.ipa",
+    "notes":  "Galeri + trim scene, Remote Monitor persisten + QR, beauty face-only, sideload expiry info."
 }
