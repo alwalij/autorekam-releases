@@ -3,8 +3,8 @@
     "versionName":  "0.4.4",
     "androidUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.4.4/AutoRekam-0.4.4-debug.apk",
     "sha256":  "2141e2ece4468ea171a19fc444a90c6c477ffd78687b1c6e09c67e703899f864",
-    "iosVersion":  "0.4.4",
-    "iosBuild":  27,
-    "iosUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.4.4/AutoRekam-ios-0.4.4.ipa",
-    "notes":  "Galeri + trim scene, Remote Monitor persisten + QR, beauty face-only, sideload expiry info."
+    "iosVersion":  "0.4.5",
+    "iosBuild":  28,
+    "iosUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.4.5/AutoRekam-ios-0.4.5.ipa",
+    "notes":  "iOS 0.4.5: audio tetap bisa diputar setelah sideload ulang (path auto-rebase). Android 0.4.4: galeri + trim, Remote Monitor."
 }
