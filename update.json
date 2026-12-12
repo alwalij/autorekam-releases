@@ -1,10 +1,10 @@
 {
-    "iosVersion":  "0.4.9",
-    "androidUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.4.9/AutoRekam-0.4.7-debug.apk",
-    "versionCode":  27,
-    "iosBuild":  32,
-    "iosUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.4.9/AutoRekam-ios-0.4.9.ipa",
-    "notes":  "Update check tidak lagi kena HTTP 403 (raw manifest). Android lama: pasang APK sekali secara manual, setelah itu update otomatis normal.",
-    "versionName":  "0.4.7",
-    "sha256":  "e52addbd4a4ae246b205fae9e93abdbfee9a8bde46f6f916ebe98fccbad8d383"
+    "iosVersion":  "0.5.0",
+    "androidUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.5.0/AutoRekam-0.4.8-debug.apk",
+    "versionCode":  28,
+    "iosBuild":  33,
+    "iosUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.5.0/AutoRekam-ios-0.5.0.ipa",
+    "notes":  "Editor potong ala CapCut: trim handle, Potong di playhead, Hapus segmen, Undo. Warna UI diperbaiki. iPhone crash potong diperbaiki.",
+    "versionName":  "0.4.8",
+    "sha256":  "6123418838e85d2c1a486f49626de5e1ab34e25beb259b48a5d9f9526510eaaa"
 }
