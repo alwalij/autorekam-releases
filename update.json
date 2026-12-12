@@ -1,10 +1,10 @@
 {
-    "versionCode":  24,
-    "versionName":  "0.4.4",
-    "androidUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.4.4/AutoRekam-0.4.4-debug.apk",
-    "sha256":  "2141e2ece4468ea171a19fc444a90c6c477ffd78687b1c6e09c67e703899f864",
-    "iosVersion":  "0.4.5",
-    "iosBuild":  28,
-    "iosUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.4.5/AutoRekam-ios-0.4.5.ipa",
-    "notes":  "iOS 0.4.5: audio tetap bisa diputar setelah sideload ulang (path auto-rebase). Android 0.4.4: galeri + trim, Remote Monitor."
+    "iosVersion":  "0.4.6",
+    "androidUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.4.6/AutoRekam-0.4.5-debug.apk",
+    "versionCode":  25,
+    "iosBuild":  29,
+    "iosUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.4.6/AutoRekam-ios-0.4.6.ipa",
+    "notes":  "Take talent: rekam mic tanpa batas, potong bagian salah lewat waveform. Trim galeri lebih halus. B-roll tetap narasi asli.",
+    "versionName":  "0.4.5",
+    "sha256":  "84ac2e5aa17078c3a57149b042b7c4045a9ab97ab21937362444597bc50990b9"
 }
