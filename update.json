@@ -1,10 +1,10 @@
 {
-    "iosVersion":  "0.5.0",
-    "androidUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.5.0/AutoRekam-0.4.8-debug.apk",
-    "versionCode":  28,
-    "iosBuild":  33,
-    "iosUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.5.0/AutoRekam-ios-0.5.0.ipa",
-    "notes":  "Editor potong ala CapCut: trim handle, Potong di playhead, Hapus segmen, Undo. Warna UI diperbaiki. iPhone crash potong diperbaiki.",
-    "versionName":  "0.4.8",
-    "sha256":  "6123418838e85d2c1a486f49626de5e1ab34e25beb259b48a5d9f9526510eaaa"
+    "iosVersion":  "0.5.1",
+    "androidUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.5.1/AutoRekam-0.4.9-debug.apk",
+    "versionCode":  29,
+    "iosBuild":  34,
+    "iosUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.5.1/AutoRekam-ios-0.5.1.ipa",
+    "notes":  "TALENT durasi bebas: aturan \u0027rekaman lebih pendek dari narasi\u0027 hanya untuk B-roll. Potong tersimpan saat Simpan.",
+    "versionName":  "0.4.9",
+    "sha256":  "6764060efb0a996022cf95020945e59ef61e61d5f4ac2254f838e6458ef7db26"
 }
