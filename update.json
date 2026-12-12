@@ -1,10 +1,10 @@
 {
-    "iosVersion":  "0.5.2",
-    "androidUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.5.2/AutoRekam-0.5.2-debug.apk",
-    "versionCode":  30,
-    "iosBuild":  35,
-    "iosUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.5.2/AutoRekam-ios-0.5.2.ipa",
-    "notes":  "Naskah teks untuk mode Tampil: tulis narasi, tiap baris jadi scene, tanpa audio. Editor baru dengan pratinjau scene dan edit teks per scene.",
-    "versionName":  "0.5.2",
-    "sha256":  "222e0761613aceeb003c5dea98138871ee55f446f68b74d6185a3dd74dc90e0f"
+    "iosVersion":  "0.5.3",
+    "androidUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.5.3/AutoRekam-0.5.3-debug.apk",
+    "versionCode":  31,
+    "iosBuild":  36,
+    "iosUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.5.3/AutoRekam-ios-0.5.3.ipa",
+    "notes":  "Pilihan B-roll kembali saat menambah narasi audio, termasuk ke produk lama. Mode bisa diubah per scene; di iPhone editor scene sekarang bisa ubah teks dan mode.",
+    "versionName":  "0.5.3",
+    "sha256":  "b79a29e5226e00a4373ef0d0d559ac60adf6b2fe8138691b1853d40cd8d1afca"
 }
