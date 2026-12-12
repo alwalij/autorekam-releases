@@ -1,10 +1,10 @@
 {
-    "iosVersion":  "0.4.6",
-    "androidUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.4.6/AutoRekam-0.4.5-debug.apk",
-    "versionCode":  25,
-    "iosBuild":  29,
-    "iosUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.4.6/AutoRekam-ios-0.4.6.ipa",
-    "notes":  "Take talent: rekam mic tanpa batas, potong bagian salah lewat waveform. Trim galeri lebih halus. B-roll tetap narasi asli.",
-    "versionName":  "0.4.5",
-    "sha256":  "84ac2e5aa17078c3a57149b042b7c4045a9ab97ab21937362444597bc50990b9"
+    "iosVersion":  "0.4.7",
+    "androidUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.4.7/AutoRekam-0.4.6-debug.apk",
+    "versionCode":  26,
+    "iosBuild":  30,
+    "iosUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.4.7/AutoRekam-ios-0.4.7.ipa",
+    "notes":  "Perbaikan potong take: pilih rentang dipakai dan buang bagian salah bicara. iPhone memakai slider waktu presisi. Android: slider tidak lagi memicu gestur back.",
+    "versionName":  "0.4.6",
+    "sha256":  "10f7700074c444b3c2c81d49e97622f0738b2885e5e6a240051e42eceb4518fe"
 }
