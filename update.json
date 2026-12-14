@@ -1,10 +1,10 @@
 {
-    "iosVersion":  "0.7.1",
+    "iosVersion":  "0.7.2",
     "androidUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.6.0-beta3/AutoRekam-0.6.0-beta3-beauty.apk",
     "versionCode":  34,
-    "iosBuild":  48,
-    "iosUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.7.1-ios-beta/AutoRekam-ios-0.7.1.ipa",
-    "notes":  "iOS 0.7.1: pengaturan kamera dirapikan (ikon wajah di studio sebagai kontrol beauty), kualitas HEVC 1080p 30fps, stabilisasi preview-optimized. Android: beauty realtime dengan perbaikan proporsi wajah.",
+    "iosBuild":  49,
+    "iosUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.7.2-ios-beta/AutoRekam-ios-0.7.2.ipa",
+    "notes":  "iOS 0.7.2: bar level Beauty (0-10) di layar kamera, bukan hanya on/off; beauty realtime default aktif. Kualitas HEVC 1080p 30fps, stabilisasi preview-optimized. Android: beauty realtime dengan perbaikan proporsi wajah.",
     "versionName":  "0.6.0-beta3",
     "sha256":  "9025c332d1b3897dd3174dfe5d5a166677fc0306c68e1f0fba26b906173faaee"
 }
