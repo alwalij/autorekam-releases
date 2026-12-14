@@ -1,10 +1,10 @@
 {
-    "iosVersion":  "0.6.7",
+    "iosVersion":  "0.6.8",
     "androidUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.6.0-beta3/AutoRekam-0.6.0-beta3-beauty.apk",
     "versionCode":  34,
-    "iosBuild":  44,
-    "iosUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.6.7-ios-beta/AutoRekam-ios-0.6.7.ipa",
-    "notes":  "iOS 0.6.7: stabilisasi video cinematic untuk rekaman realtime (seperti kamera bawaan), preview tetap hidup, GPU 1080p 30fps. Android: beauty realtime dengan perbaikan proporsi wajah.",
+    "iosBuild":  45,
+    "iosUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.6.8-ios-beta/AutoRekam-ios-0.6.8.ipa",
+    "notes":  "iOS 0.6.8: stabilisasi cinematic + smooth autofocus agar rekaman lebih stabil seperti kamera bawaan; preview tetap hidup; GPU 1080p 30fps. Android: beauty realtime dengan perbaikan proporsi wajah.",
     "versionName":  "0.6.0-beta3",
     "sha256":  "9025c332d1b3897dd3174dfe5d5a166677fc0306c68e1f0fba26b906173faaee"
 }
