@@ -1,10 +1,10 @@
 {
-    "iosVersion":  "0.8.4",
+    "iosVersion":  "0.8.5",
     "androidUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.6.0-beta4/AutoRekam-0.6.0-beta4-beauty.apk",
     "versionCode":  35,
-    "iosBuild":  54,
-    "iosUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.8.4-ios-beta/AutoRekam-ios-0.8.4.ipa",
-    "notes":  "Android 0.6.0-beta4: ikon CropFree menampilkan safe area guide 1080x1920 (atas 160, bawah 480, sisi 120), UI-only. iOS 0.8.4: safe area guide + UI beauty ringkas. Beauty realtime tetap.",
+    "iosBuild":  55,
+    "iosUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.8.5-ios-beta/AutoRekam-ios-0.8.5.ipa",
+    "notes":  "Android 0.6.0-beta4: ikon CropFree menampilkan safe area guide 1080x1920 (atas 160, bawah 480, sisi 120), UI-only. iOS 0.8.5: perbaikan audio mic talent di mode Tampil di kamera; rekaman tidak lagi gagal karena track audio hilang. Beauty realtime + safe area guide tetap.",
     "versionName":  "0.6.0-beta4",
     "sha256":  "79549293653190b691775cce02c6336cc26429bc26e96c59bcaa8bc0470f396c"
 }
