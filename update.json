@@ -1,10 +1,10 @@
 {
-    "iosVersion":  "0.8.7",
+    "iosVersion":  "0.8.8",
     "androidUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.6.0-beta5/AutoRekam-0.6.0-beta5-beauty.apk",
     "versionCode":  36,
-    "iosBuild":  57,
-    "iosUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.8.7-ios-beta/AutoRekam-ios-0.8.7.ipa",
-    "notes":  "iOS 0.8.7: perbaikan macet setelah menyimpan potongan take talent; spektrum audio + Auto hening di menu Potong tetap. Android 0.6.0-beta5: spektrum audio + Auto hening di menu Potong (titik potong tetap tersimpan \u0026 bisa diedit). Safe area guide + beauty realtime tetap.",
+    "iosBuild":  58,
+    "iosUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.8.8-ios-beta/AutoRekam-ios-0.8.8.ipa",
+    "notes":  "iOS 0.8.8: spektrum audio \u0026 Auto hening aktif lagi di menu Potong (track audio .mov didekode via AVAssetReader), simpan potongan tidak macet. Android 0.6.0-beta5: spektrum audio + Auto hening di menu Potong (titik potong tetap tersimpan \u0026 bisa diedit). Safe area guide + beauty realtime tetap.",
     "versionName":  "0.6.0-beta5",
     "sha256":  "d4c36f79459f7a8a4617482e1f10f5a6fab40bc518596b648810f6984dd2ffdd"
 }
