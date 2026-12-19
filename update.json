@@ -1,10 +1,10 @@
 {
-    "iosVersion":  "0.8.9",
-    "androidUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.6.0-beta6/AutoRekam-0.6.0-beta6-beauty.apk",
-    "versionCode":  37,
-    "iosBuild":  59,
-    "iosUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.8.9-ios-beta/AutoRekam-ios-0.8.9.ipa",
-    "notes":  "iOS 0.8.9 \u0026 Android 0.6.0-beta6: koreksi salah kata transkrip Whisper dengan DeepSeek otomatis jika API key tersedia (timestamp tetap; tanpa key/gagal tetap pakai transkrip asli). Spektrum audio + Auto hening di menu Potong tetap. Safe area guide + beauty realtime tetap.",
-    "versionName":  "0.6.0-beta6",
-    "sha256":  "94ee4a2959251aebdebd8aa845eb1c86a51c1e4343507c7b2f3361b8dc9c964e"
+    "iosVersion":  "0.8.10",
+    "androidUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.6.0-beta7/AutoRekam-0.6.0-beta7-beauty.apk",
+    "versionCode":  38,
+    "iosBuild":  60,
+    "iosUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.8.10-ios-beta/AutoRekam-ios-0.8.10.ipa",
+    "notes":  "iOS 0.8.10 \u0026 Android 0.6.0-beta7: volume narasi (default 100%) + volume B-roll (default 0%) saat pilih video galeri untuk scene, bisa preview campuran sebelum simpan dan hasil ekspor ikut dicampur. Koreksi kata DeepSeek, spektrum audio + Auto hening, safe area guide \u0026 beauty realtime tetap.",
+    "versionName":  "0.6.0-beta7",
+    "sha256":  "c309e5f237d16b48f07ba79f044e9d1f34829e5a0cd9775ae2d9b22648e16614"
 }
