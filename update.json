@@ -1,10 +1,10 @@
 {
     "iosVersion":  "0.8.10",
-    "androidUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.6.0-beta7/AutoRekam-0.6.0-beta7-beauty.apk",
-    "versionCode":  38,
+    "androidUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.6.0-beta8/AutoRekam-0.6.0-beta8-beauty.apk",
+    "versionCode":  39,
     "iosBuild":  60,
     "iosUrl":  "https://github.com/alwalij/autorekam-releases/releases/download/v0.8.10-ios-beta/AutoRekam-ios-0.8.10.ipa",
-    "notes":  "iOS 0.8.10 \u0026 Android 0.6.0-beta7: volume narasi (default 100%) + volume B-roll (default 0%) saat pilih video galeri untuk scene, bisa preview campuran sebelum simpan dan hasil ekspor ikut dicampur. Koreksi kata DeepSeek, spektrum audio + Auto hening, safe area guide \u0026 beauty realtime tetap.",
-    "versionName":  "0.6.0-beta7",
-    "sha256":  "c309e5f237d16b48f07ba79f044e9d1f34829e5a0cd9775ae2d9b22648e16614"
+    "notes":  "Android 0.6.0-beta8: widget audio melayang per narasi + shortcut/pin layar utama; izin tampil di atas aplikasi lain; audio ke speaker untuk direkam mic kamera lain. iOS 0.8.10: volume narasi 100% + B-roll 0% saat pilih video galeri dengan preview campuran. Koreksi kata DeepSeek, spektrum audio + Auto hening tetap.",
+    "versionName":  "0.6.0-beta8",
+    "sha256":  "aab083ca0a511231aa922334bc95ac95f44d32bd3a77fcc44f411a73d3809263"
 }
